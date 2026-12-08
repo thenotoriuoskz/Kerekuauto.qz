@@ -1,0 +1,1583 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KEREKU AUTO — Автосалон в Павлодаре | Автокредит, Рассрочка, Trade-In</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              black: '#070809',
+              dark: '#0E1013',
+              card: '#14171B',
+              cardHover: '#1A1E24',
+              border: '#232830',
+              green: '#5B8F29',
+              greenLight: '#74B835',
+              greenGlow: 'rgba(116, 184, 53, 0.16)',
+              silver: '#A1A1AA'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #070809;
+      color: #F4F4F5;
+    }
+    section[id] {
+      scroll-margin-top: 88px;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0E1013;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #272D36;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #5B8F29;
+    }
+    input[type="range"] {
+      appearance: none;
+      -webkit-appearance: none;
+      background: #232830;
+      height: 7px;
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #74B835;
+      border: 3px solid #0E1013;
+      box-shadow: 0 0 0 2px #74B835;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-green selection:text-white">
+
+  <!-- ВЕРХНЯЯ ИНФО-ПАНЕЛЬ -->
+  <div class="bg-brand-dark border-b border-brand-border text-xs text-zinc-400">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 text-zinc-200 font-medium">
+          <span class="w-2 h-2 rounded-full bg-brand-greenLight animate-pulse"></span>
+          г. Павлодар • Ежедневно 09:00 – 20:00 без выходных
+        </span>
+        <span class="hidden md:inline text-zinc-700">|</span>
+        <a href="#contacts" class="hidden md:inline hover:text-brand-greenLight transition">ул. Камзина, 78</a>
+        <span class="hidden md:inline text-zinc-700">|</span>
+        <a href="#contacts" class="hidden md:inline hover:text-brand-greenLight transition">ул. Толстого, 107/1</a>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://www.instagram.com/kereku_auto/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-zinc-300 hover:text-brand-greenLight font-medium transition">
+          <svg class="w-3.5 h-3.5 text-brand-greenLight" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          <span>@kereku_auto</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ШАПКА (STICKY HEADER) -->
+  <header class="sticky top-0 z-40 bg-brand-black/90 backdrop-blur-xl border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between gap-3">
+      <!-- ЛОГОТИП -->
+      <a href="#" class="flex items-center gap-3 shrink-0 group">
+        <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-brand-card border border-brand-border flex items-center justify-center p-1 group-hover:border-brand-green/60 transition">
+          <svg class="w-full h-full" viewBox="0 0 160 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 25C14 25 10 31 10 38C10 45 16 49 22 49C26 49 28 46 28 43C28 40 25 38 22 38M22 25V95M22 60C14 60 10 66 10 73C10 80 16 84 22 84C26 84 28 81 28 78" stroke="#74B835" stroke-width="4" stroke-linecap="round"/>
+            <path d="M138 25C146 25 150 31 150 38C150 45 144 49 138 49C134 49 132 46 132 43C132 40 135 38 138 38M138 25V95M138 60C146 60 150 66 150 73C150 80 144 84 138 84C134 84 132 81 132 78" stroke="#74B835" stroke-width="4" stroke-linecap="round"/>
+            <path d="M36 52V24C52 14 108 14 124 24V52" stroke="#A1A1AA" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M34 55C40 49 52 47 62 41C73 34 94 33 108 41C118 46 125 48 127 54L124 60H114C114 54 104 54 104 60H58C58 54 48 54 48 60H36L34 55Z" fill="#27272A" stroke="#E4E4E7" stroke-width="2.5"/>
+            <circle cx="53" cy="60" r="6" fill="#070809" stroke="#E4E4E7" stroke-width="2.5"/>
+            <circle cx="109" cy="60" r="6" fill="#070809" stroke="#E4E4E7" stroke-width="2.5"/>
+            <path d="M33 69L127 66" stroke="#74B835" stroke-width="5" stroke-linecap="round"/>
+            <path d="M44 96L80 118" stroke="#A1A1AA" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M116 96L80 118" stroke="#74B835" stroke-width="4.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="leading-none">
+          <div class="text-lg sm:text-2xl font-black tracking-wider">
+            <span class="text-white">KEREKU</span> <span class="text-brand-greenLight">AUTO</span>
+          </div>
+          <div class="text-[10px] sm:text-[11px] text-zinc-400 tracking-widest uppercase mt-1">Автосалон • Павлодар</div>
+        </div>
+      </a>
+
+      <!-- НАВИГАЦИОННЫЕ ВКЛАДКИ -->
+      <nav id="mainNav" class="flex items-center gap-1 overflow-x-auto no-scrollbar bg-brand-card p-1.5 rounded-2xl border border-brand-border">
+        <a href="#catalog" data-nav="catalog" class="nav-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-zinc-300 hover:text-white transition whitespace-nowrap">
+          Каталог авто
+        </a>
+        <a href="#calculator" data-nav="calculator" class="nav-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-zinc-300 hover:text-white transition whitespace-nowrap">
+          Калькулятор
+        </a>
+        <a href="#services" data-nav="services" class="nav-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-zinc-300 hover:text-white transition whitespace-nowrap">
+          Trade-In и услуги
+        </a>
+        <a href="#contacts" data-nav="contacts" class="nav-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-zinc-300 hover:text-white transition whitespace-nowrap">
+          Адреса
+        </a>
+      </nav>
+
+      <!-- КНОПКА СВЯЗИ -->
+      <button type="button" onclick="openContactModal()" class="hidden lg:inline-flex items-center gap-2 bg-brand-green hover:bg-brand-greenLight text-white text-sm font-bold px-4 py-2.5 rounded-xl transition shadow-lg shadow-brand-green/25 shrink-0">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span>Связаться</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ГЛАВНЫЙ ЭКРАН (HERO) -->
+  <section class="relative overflow-hidden border-b border-brand-border">
+    <div class="absolute -top-40 left-1/3 w-[650px] h-[350px] bg-brand-green/15 blur-[140px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 py-12 lg:py-16 grid lg:grid-cols-12 gap-10 items-center relative z-10">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-card border border-brand-border text-xs font-medium text-zinc-300">
+          <span class="w-2 h-2 rounded-full bg-brand-greenLight"></span>
+          Автосалон №1 по удобству подбора в Павлодаре
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl lg:text-[56px] font-black tracking-tight leading-[1.08]">
+          Автомобили в <span class="text-brand-greenLight">кредит и рассрочку</span> с одобрением за 30 минут
+        </h1>
+
+        <p class="text-zinc-400 text-base sm:text-lg max-w-2xl leading-relaxed">
+          Подаем заявку сразу примерно в <strong class="text-white">15 банков Казахстана</strong>. Обменяем ваш автомобиль по <strong class="text-white">Trade-In</strong> или возьмем на <strong class="text-white">комиссионную продажу</strong> на двух площадках в Павлодаре.
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+          <div class="bg-brand-card/90 border border-brand-border rounded-2xl p-3.5">
+            <div class="text-xl font-black text-brand-greenLight">~15</div>
+            <div class="text-xs text-zinc-400 mt-0.5">банков-партнеров</div>
+          </div>
+          <div class="bg-brand-card/90 border border-brand-border rounded-2xl p-3.5">
+            <div class="text-xl font-black text-white">0%</div>
+            <div class="text-xs text-zinc-400 mt-0.5">взнос по кредиту</div>
+          </div>
+          <div class="bg-brand-card/90 border border-brand-border rounded-2xl p-3.5">
+            <div class="text-xl font-black text-white">Trade-In</div>
+            <div class="text-xs text-zinc-400 mt-0.5">обмен день в день</div>
+          </div>
+          <div class="bg-brand-card/90 border border-brand-border rounded-2xl p-3.5">
+            <div class="text-xl font-black text-white">09–20</div>
+            <div class="text-xs text-zinc-400 mt-0.5">без выходных</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ИНТЕРАКТИВНЫЙ МАСТЕР ПОДБОРА -->
+      <div class="lg:col-span-5">
+        <div class="bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+          <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-brand-green via-brand-greenLight to-brand-green"></div>
+          <div class="flex items-center justify-between mb-2">
+            <h2 class="text-xl font-extrabold">Подобрать авто или одобрение</h2>
+            <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-brand-green/20 text-brand-greenLight">2 мин</span>
+          </div>
+          <p class="text-xs sm:text-sm text-zinc-400 mb-5">
+            Укажите задачу и удобный адрес — сразу сформируем готовое обращение менеджеру в WhatsApp.
+          </p>
+
+          <form id="quickLeadForm" class="space-y-4">
+            <div>
+              <label class="block text-xs font-medium text-zinc-400 mb-2">1. Что вас интересует?</label>
+              <div class="grid grid-cols-2 gap-2" id="goalButtons">
+                <button type="button" data-goal="Автокредит (~15 банков)" class="goal-chip active bg-brand-green text-white border border-brand-green text-xs font-bold py-2.5 px-3 rounded-xl transition text-left">
+                  Автокредит
+                </button>
+                <button type="button" data-goal="Рассрочка на авто" class="goal-chip bg-brand-black text-zinc-300 border border-brand-border hover:border-zinc-600 text-xs font-bold py-2.5 px-3 rounded-xl transition text-left">
+                  Рассрочка
+                </button>
+                <button type="button" data-goal="Обмен авто (Trade-In)" class="goal-chip bg-brand-black text-zinc-300 border border-brand-border hover:border-zinc-600 text-xs font-bold py-2.5 px-3 rounded-xl transition text-left">
+                  Trade-In (Обмен)
+                </button>
+                <button type="button" data-goal="Комиссионная продажа" class="goal-chip bg-brand-black text-zinc-300 border border-brand-border hover:border-zinc-600 text-xs font-bold py-2.5 px-3 rounded-xl transition text-left">
+                  Комиссия
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-medium text-zinc-400 mb-2">2. Удобный автосалон в Павлодаре</label>
+              <div class="grid grid-cols-2 gap-2" id="branchButtons">
+                <button type="button" data-branch="kamzina" class="lead-branch-chip active bg-brand-green/20 text-brand-greenLight border border-brand-green text-xs font-bold py-2.5 px-3 rounded-xl transition text-left">
+                  <div>Камзина, 78</div>
+                  <div class="text-[10px] opacity-80 font-normal mt-0.5">+7 706 635-01-01</div>
+                </button>
+                <button type="button" data-branch="tolstogo" class="lead-branch-chip bg-brand-black text-zinc-300 border border-brand-border hover:border-zinc-600 text-xs font-bold py-2.5 px-3 rounded-xl transition text-left">
+                  <div>Толстого, 107/1</div>
+                  <div class="text-[10px] text-zinc-500 font-normal mt-0.5">+7 706 635-01-10</div>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-medium text-zinc-400 mb-1.5">3. Марка, модель или бюджет</label>
+              <input id="leadNote" type="text" placeholder="Например: Camry 70 или бюджет 7–9 млн ₸"
+                     class="w-full bg-brand-black border border-brand-border rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-brand-green transition" />
+            </div>
+
+            <button type="submit" class="w-full bg-brand-green hover:bg-brand-greenLight text-white font-bold py-3.5 rounded-xl transition shadow-lg shadow-brand-green/25 flex items-center justify-center gap-2">
+              <span>Перейти в WhatsApp к менеджеру</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАТАЛОГ АВТОМОБИЛЕЙ -->
+  <section id="catalog" class="max-w-7xl mx-auto px-4 py-16">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+      <div>
+        <div class="inline-flex items-center gap-2 text-brand-greenLight text-xs font-bold uppercase tracking-widest">
+          <span>Витрина салона</span>
+          <span id="carsCounter" class="px-2 py-0.5 rounded-full bg-brand-green/20 text-brand-greenLight text-[11px]">2 авто</span>
+        </div>
+        <h2 class="text-2xl sm:text-4xl font-black mt-1">Автомобили в наличии</h2>
+      </div>
+
+      <div class="w-full lg:w-80 relative">
+        <input id="searchInput" type="text" placeholder="Поиск по марке или модели..."
+               class="w-full bg-brand-card border border-brand-border rounded-xl pl-10 pr-4 py-2.5 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-brand-green transition" />
+        <svg class="w-4 h-4 text-zinc-500 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"/></svg>
+      </div>
+    </div>
+
+    <div class="bg-brand-card border border-brand-border rounded-2xl p-3 sm:p-4 mb-8 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-1.5 bg-brand-black p-1 rounded-xl border border-brand-border">
+        <button type="button" data-branch="all" class="branch-btn bg-brand-green text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-lg transition">
+          Все площадки
+        </button>
+        <button type="button" data-branch="kamzina" class="branch-btn text-zinc-400 hover:text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg transition">
+          Камзина, 78
+        </button>
+        <button type="button" data-branch="tolstogo" class="branch-btn text-zinc-400 hover:text-white text-xs sm:text-sm font-semibold px-3.5 py-2 rounded-lg transition">
+          Толстого, 107/1
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
+        <select id="budgetSelect" class="flex-1 sm:flex-none bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-zinc-200 focus:outline-none focus:border-brand-green">
+          <option value="all">Любой бюджет</option>
+          <option value="7000000">До 7 млн ₸</option>
+          <option value="10000000">До 10 млн ₸</option>
+          <option value="15000000">До 15 млн ₸</option>
+        </select>
+
+        <select id="sortSelect" class="flex-1 sm:flex-none bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-zinc-200 focus:outline-none focus:border-brand-green">
+          <option value="default">Сортировка: по умолчанию</option>
+          <option value="priceAsc">Сначала дешевле</option>
+          <option value="priceDesc">Сначала дороже</option>
+          <option value="yearDesc">Сначала новее</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="carsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <div id="emptyState" class="hidden text-center py-14 bg-brand-card border border-brand-border rounded-2xl">
+      <div class="text-lg font-bold text-zinc-200">По выбранным фильтрам машин не найдено</div>
+      <p class="text-sm text-zinc-400 mt-1">Попробуйте сбросить фильтры или напишите нам — подберем авто на площадке.</p>
+      <button type="button" onclick="resetFilters()" class="mt-4 bg-brand-green hover:bg-brand-greenLight text-white text-sm font-bold px-5 py-2.5 rounded-xl transition">
+        Сбросить фильтры
+      </button>
+    </div>
+
+    <div class="mt-10 bg-gradient-to-r from-brand-card via-brand-card to-brand-green/10 border border-brand-border rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <div class="w-12 h-12 rounded-2xl bg-brand-green/20 text-brand-greenLight flex items-center justify-center shrink-0">
+          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </div>
+        <div>
+          <h3 class="font-bold text-base sm:text-lg">Все свежие поступления в @kereku_auto</h3>
+          <p class="text-xs sm:text-sm text-zinc-400">Смотрите видеообзоры, толщиномер и новые авто в сторис каждый день</p>
+        </div>
+      </div>
+      <a href="https://www.instagram.com/kereku_auto/" target="_blank" rel="noopener" class="w-full sm:w-auto text-center bg-zinc-800 hover:bg-brand-green text-white text-sm font-bold px-5 py-3 rounded-xl transition">
+        Открыть Instagram
+      </a>
+    </div>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР КРЕДИТА И РАССРОЧКИ -->
+  <section id="calculator" class="bg-brand-dark border-y border-brand-border py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-brand-greenLight text-xs font-bold uppercase tracking-widest">Кредит и рассрочка</span>
+          <h2 class="text-2xl sm:text-4xl font-black mt-1">Онлайн-калькулятор платежа</h2>
+        </div>
+        <div id="calcSelectedCarBadge" class="hidden items-center gap-2 px-3.5 py-2 rounded-xl bg-brand-card border border-brand-green/40 text-xs text-zinc-300">
+          <span>Расчет для: <strong id="calcCarName" class="text-brand-greenLight"></strong></span>
+          <button type="button" onclick="clearCalcCar()" class="text-zinc-500 hover:text-white ml-1">✕</button>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-8 space-y-6">
+          <div class="flex gap-2 bg-brand-black p-1.5 rounded-2xl border border-brand-border">
+            <button type="button" id="modeCredit" class="flex-1 py-3 rounded-xl text-sm font-bold bg-brand-green text-white transition">
+              Автокредит (~15 банков)
+            </button>
+            <button type="button" id="modeInstallment" class="flex-1 py-3 rounded-xl text-sm font-bold text-zinc-400 hover:text-white transition">
+              Рассрочка (0%)
+            </button>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline text-sm mb-2.5">
+              <span class="text-zinc-400">Стоимость автомобиля</span>
+              <span id="calcPriceVal" class="font-black text-xl text-white">7 500 000 ₸</span>
+            </div>
+            <input id="calcPrice" type="range" min="2000000" max="35000000" step="100000" value="7500000" class="w-full" />
+            <div class="flex justify-between text-[11px] text-zinc-500 mt-1.5">
+              <span>2 млн ₸</span>
+              <span>18 млн ₸</span>
+              <span>35 млн ₸</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline text-sm mb-2.5">
+              <span class="text-zinc-400">Первоначальный взнос (<span id="calcDownPct" class="text-white font-semibold">20</span>%)</span>
+              <span id="calcDownVal" class="font-black text-xl text-brand-greenLight">1 500 000 ₸</span>
+            </div>
+            <input id="calcDown" type="range" min="0" max="70" step="5" value="20" class="w-full" />
+            <div class="flex gap-2 mt-3">
+              <button type="button" onclick="setDownPct(0)" class="text-xs bg-brand-black hover:bg-zinc-800 border border-brand-border px-2.5 py-1 rounded-lg text-zinc-300 transition">0%</button>
+              <button type="button" onclick="setDownPct(10)" class="text-xs bg-brand-black hover:bg-zinc-800 border border-brand-border px-2.5 py-1 rounded-lg text-zinc-300 transition">10%</button>
+              <button type="button" onclick="setDownPct(20)" class="text-xs bg-brand-black hover:bg-zinc-800 border border-brand-border px-2.5 py-1 rounded-lg text-zinc-300 transition">20%</button>
+              <button type="button" onclick="setDownPct(30)" class="text-xs bg-brand-black hover:bg-zinc-800 border border-brand-border px-2.5 py-1 rounded-lg text-zinc-300 transition">30%</button>
+              <button type="button" onclick="setDownPct(50)" class="text-xs bg-brand-black hover:bg-zinc-800 border border-brand-border px-2.5 py-1 rounded-lg text-zinc-300 transition">50%</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline text-sm mb-2.5">
+              <span class="text-zinc-400">Срок кредитования</span>
+              <span id="calcMonthsVal" class="font-black text-xl text-white">60 мес. (5 лет)</span>
+            </div>
+            <input id="calcMonths" type="range" min="6" max="84" step="6" value="60" class="w-full" />
+            <div class="flex gap-2 mt-3">
+              <button type="button" onclick="setMonths(12)" class="text-xs bg-brand-black hover:bg-zinc-800 border border-brand-border px-2.5 py-1 rounded-lg text-zinc-300 transition">1 год</button>
+              <button type="button" onclick="setMonths(24)" class="text-xs bg-brand-black hover:bg-zinc-800 border border-brand-border px-2.5 py-1 rounded-lg text-zinc-300 transition">2 года</button>
+              <button type="button" onclick="setMonths(36)" class="text-xs bg-brand-black hover:bg-zinc-800 border border-brand-border px-2.5 py-1 rounded-lg text-zinc-300 transition">3 года</button>
+              <button type="button" onclick="setMonths(60)" class="text-xs bg-brand-black hover:bg-zinc-800 border border-brand-border px-2.5 py-1 rounded-lg text-zinc-300 transition">5 лет</button>
+              <button type="button" onclick="setMonths(84)" class="text-xs bg-brand-black hover:bg-zinc-800 border border-brand-border px-2.5 py-1 rounded-lg text-zinc-300 transition">7 лет</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 bg-gradient-to-b from-brand-card to-brand-black border border-brand-green/50 rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-2xl">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs uppercase tracking-wider text-brand-greenLight font-bold">Ваш ориентир</span>
+              <span class="text-xs text-zinc-400">Одобрение по 2 документам</span>
+            </div>
+
+            <div class="mt-5 pb-6 border-b border-brand-border">
+              <div class="text-sm text-zinc-400">Ежемесячный платеж от</div>
+              <div id="calcMonthly" class="text-4xl sm:text-5xl font-black text-white mt-1">158 400 ₸</div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4 py-6 text-sm">
+              <div class="bg-brand-black/60 border border-brand-border rounded-2xl p-3.5">
+                <div class="text-xs text-zinc-400">Сумма финансирования</div>
+                <div id="calcLoanAmount" class="font-extrabold text-base sm:text-lg text-white mt-1">6 000 000 ₸</div>
+              </div>
+              <div class="bg-brand-black/60 border border-brand-border rounded-2xl p-3.5">
+                <div class="text-xs text-zinc-400">Банков в подборе</div>
+                <div class="font-extrabold text-base sm:text-lg text-brand-greenLight mt-1">~15 банков РК</div>
+              </div>
+            </div>
+
+            <p class="text-xs text-zinc-500 leading-relaxed">
+              * Точный ежемесячный платеж рассчитывается индивидуально после подачи заявки в банки-партнеры.
+            </p>
+          </div>
+
+          <div class="pt-6 space-y-2.5">
+            <button type="button" id="sendCalcWa" class="w-full bg-brand-green hover:bg-brand-greenLight text-white font-bold py-4 rounded-xl transition shadow-lg shadow-brand-green/25">
+              Проверить одобрение по расчету в WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRADE-IN И УСЛУГИ -->
+  <section id="services" class="max-w-7xl mx-auto px-4 py-16">
+    <div class="max-w-2xl mb-8">
+      <span class="text-brand-greenLight text-xs font-bold uppercase tracking-widest">Все услуги салона</span>
+      <h2 class="text-2xl sm:text-4xl font-black mt-1">Удобные способы покупки и продажи</h2>
+    </div>
+
+    <div class="flex flex-wrap gap-2 mb-6" id="serviceTabs">
+      <button type="button" data-service="credit" class="service-tab bg-brand-green text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl transition">
+        Автокредит (~15 банков)
+      </button>
+      <button type="button" data-service="installment" class="service-tab bg-brand-card border border-brand-border text-zinc-300 hover:text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl transition">
+        Рассрочка
+      </button>
+      <button type="button" data-service="tradein" class="service-tab bg-brand-card border border-brand-border text-zinc-300 hover:text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl transition">
+        Trade-In (Обмен авто)
+      </button>
+      <button type="button" data-service="commission" class="service-tab bg-brand-card border border-brand-border text-zinc-300 hover:text-white font-bold text-xs sm:text-sm px-4 py-3 rounded-xl transition">
+        Комиссионная продажа
+      </button>
+    </div>
+
+    <div id="serviceContent" class="bg-brand-card border border-brand-border rounded-3xl p-6 sm:p-10"></div>
+  </section>
+
+  <!-- АДРЕСА И КОНТАКТЫ -->
+  <section id="contacts" class="bg-brand-dark border-t border-brand-border py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="max-w-2xl mb-10">
+        <span class="text-brand-greenLight text-xs font-bold uppercase tracking-widest">Контакты</span>
+        <h2 class="text-2xl sm:text-4xl font-black mt-1">Две площадки в г. Павлодар</h2>
+        <p class="text-zinc-400 text-sm sm:text-base mt-2">Ждем вас ежедневно с 9:00 до 20:00 без перерывов и выходных.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-brand-card border border-brand-border hover:border-brand-green/50 rounded-3xl p-6 sm:p-8 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-brand-green/20 text-brand-greenLight text-xs font-bold">Филиал №1</span>
+              <span class="text-xs text-zinc-400">Открыто: 09:00 – 20:00</span>
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-black">ул. Камзина, 78</h3>
+            <p class="text-sm text-zinc-400 mt-2">г. Павлодар • Без перерывов и выходных</p>
+
+            <div class="mt-5 p-4 rounded-2xl bg-brand-black border border-brand-border flex items-center justify-between">
+              <div>
+                <div class="text-xs text-zinc-500">Номер WhatsApp и звонков</div>
+                <div class="text-base sm:text-lg font-extrabold text-white mt-0.5">+7 706 635-01-01</div>
+              </div>
+              <a href="tel:+77066350101" class="text-xs font-bold px-3 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition">
+                Позвонить
+              </a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 mt-6">
+            <a href="https://wa.me/77066350101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%B2%20Kereku%20Auto%20(%D0%9A%D0%B0%D0%BC%D0%B7%D0%B8%D0%BD%D0%B0%2078)." target="_blank" rel="noopener"
+               class="text-center bg-brand-green hover:bg-brand-greenLight text-white text-sm font-bold py-3.5 rounded-xl transition">
+              WhatsApp
+            </a>
+            <a href="https://2gis.kz/pavlodar/search/%D0%9A%D0%B0%D0%BC%D0%B7%D0%B8%D0%BD%D0%B0%2078" target="_blank" rel="noopener"
+               class="text-center bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-sm font-bold py-3.5 rounded-xl transition">
+              Маршрут 2GIS
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-brand-card border border-brand-border hover:border-brand-green/50 rounded-3xl p-6 sm:p-8 flex flex-col justify-between transition">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-full bg-brand-green/20 text-brand-greenLight text-xs font-bold">Филиал №2</span>
+              <span class="text-xs text-zinc-400">Открыто: 09:00 – 20:00</span>
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-black">ул. Толстого, 107/1</h3>
+            <p class="text-sm text-zinc-400 mt-2">г. Павлодар • Без перерывов и выходных</p>
+
+            <div class="mt-5 p-4 rounded-2xl bg-brand-black border border-brand-border flex items-center justify-between">
+              <div>
+                <div class="text-xs text-zinc-500">Номер WhatsApp и звонков</div>
+                <div class="text-base sm:text-lg font-extrabold text-white mt-0.5">+7 706 635-01-10</div>
+              </div>
+              <a href="tel:+77066350110" class="text-xs font-bold px-3 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 transition">
+                Позвонить
+              </a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 mt-6">
+            <a href="https://wa.me/77066350110?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%B2%20Kereku%20Auto%20(%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%20107%2F1)." target="_blank" rel="noopener"
+               class="text-center bg-brand-green hover:bg-brand-greenLight text-white text-sm font-bold py-3.5 rounded-xl transition">
+              WhatsApp
+            </a>
+            <a href="https://2gis.kz/pavlodar/search/%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%20107%2F1" target="_blank" rel="noopener"
+               class="text-center bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-sm font-bold py-3.5 rounded-xl transition">
+              Маршрут 2GIS
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОДВАЛ -->
+  <footer class="bg-brand-black border-t border-brand-border py-8 text-xs text-zinc-500">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>© 2026 <strong class="text-zinc-300">KEREKU AUTO</strong> • Автосалон в г. Павлодар</div>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="https://www.instagram.com/kereku_auto/" target="_blank" rel="noopener" class="hover:text-brand-greenLight transition">Instagram (@kereku_auto)</a>
+        <a href="https://wa.me/77066350101" target="_blank" rel="noopener" class="hover:text-brand-greenLight transition">Камзина 78</a>
+        <a href="https://wa.me/77066350110" target="_blank" rel="noopener" class="hover:text-brand-greenLight transition">Толстого 107/1</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ПЛАВАЮЩАЯ КНОПКА WHATSAPP -->
+  <button type="button" onclick="openContactModal()"
+          class="fixed bottom-5 right-5 z-40 bg-brand-green hover:bg-brand-greenLight text-white font-bold px-4 py-3.5 rounded-full shadow-2xl shadow-brand-green/40 flex items-center gap-2 transition hover:scale-105">
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span class="text-xs sm:text-sm">WhatsApp</span>
+  </button>
+
+  <!-- МОДАЛЬНОЕ ОКНО ВЫБОРА ФИЛИАЛА -->
+  <div id="contactModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-brand-card border border-brand-border rounded-3xl max-w-md w-full p-6 space-y-4 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-xl font-black">Выберите автосалон</h3>
+        <button type="button" onclick="closeContactModal()" class="w-8 h-8 rounded-full bg-zinc-800 hover:bg-brand-green text-white flex items-center justify-center transition">✕</button>
+      </div>
+      <p class="text-sm text-zinc-400">Оба салона работают с 09:00 до 20:00 без выходных.</p>
+
+      <div class="space-y-3 pt-1">
+        <a href="https://wa.me/77066350101?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%B2%20Kereku%20Auto%20(%D0%9A%D0%B0%D0%BC%D0%B7%D0%B8%D0%BD%D0%B0%2078)." target="_blank" rel="noopener"
+           class="block p-4 rounded-2xl bg-brand-black hover:border-brand-green border border-brand-border transition">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-white">ул. Камзина, 78</span>
+            <span class="text-xs font-bold text-brand-greenLight">WhatsApp →</span>
+          </div>
+          <div class="text-xs text-zinc-400 mt-1">+7 706 635-01-01</div>
+        </a>
+
+        <a href="https://wa.me/77066350110?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%B2%20Kereku%20Auto%20(%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%20107%2F1)." target="_blank" rel="noopener"
+           class="block p-4 rounded-2xl bg-brand-black hover:border-brand-green border border-brand-border transition">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-white">ул. Толстого, 107/1</span>
+            <span class="text-xs font-bold text-brand-greenLight">WhatsApp →</span>
+          </div>
+          <div class="text-xs text-zinc-400 mt-1">+7 706 635-01-10</div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- МОДАЛЬНОЕ ОКНО КАРТОЧКИ АВТО -->
+  <div id="carModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-brand-card border border-brand-border rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl my-auto">
+      <div class="relative w-full h-64 sm:h-80 overflow-hidden bg-zinc-900 flex items-center justify-center">
+        <img id="modalBgImg" src="" alt="" class="absolute inset-0 w-full h-full object-cover blur-xl scale-110 opacity-45 pointer-events-none" />
+        <img id="modalImg" src="" alt="" class="relative z-10 max-h-full max-w-full object-contain" />
+        <button type="button" id="closeModal" class="absolute top-3.5 right-3.5 z-20 w-9 h-9 rounded-full bg-black/75 text-white hover:bg-brand-green flex items-center justify-center transition">✕</button>
+        <span id="modalBranchBadge" class="absolute top-3.5 left-3.5 z-20 px-3 py-1.5 rounded-xl bg-black/80 text-xs font-bold text-brand-greenLight border border-brand-green/40"></span>
+      </div>
+
+      <div id="modalThumbs" class="flex gap-2 px-6 pt-4 overflow-x-auto no-scrollbar"></div>
+
+      <div class="p-6 space-y-5">
+        <div class="flex flex-wrap items-baseline justify-between gap-2">
+          <div>
+            <h3 id="modalTitle" class="text-2xl font-black"></h3>
+            <div id="modalMonthlyBadge" class="text-xs text-zinc-400 mt-1"></div>
+          </div>
+          <div id="modalPrice" class="text-2xl sm:text-3xl font-black text-brand-greenLight"></div>
+        </div>
+
+        <div id="modalSpecs" class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs bg-brand-black p-4 rounded-2xl border border-brand-border"></div>
+
+        <p id="modalDesc" class="text-sm text-zinc-300 leading-relaxed"></p>
+
+        <div class="grid sm:grid-cols-2 gap-3 pt-1">
+          <a id="modalWaLink" href="#" target="_blank" rel="noopener" class="text-center bg-brand-green hover:bg-brand-greenLight text-white font-bold py-3.5 px-4 rounded-xl transition">
+            Написать в WhatsApp
+          </a>
+          <button type="button" id="modalCalcBtn" class="bg-zinc-800 hover:bg-zinc-700 text-white font-bold py-3.5 px-4 rounded-xl transition">
+            Рассчитать кредит на это авто
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- УМНЫЙ ПОМОЩНИК ДЛЯ ДОБАВЛЕНИЯ МАШИН -->
+  <section id="adminHelper" class="max-w-7xl mx-auto px-4 py-12">
+    <div class="bg-brand-card border-2 border-dashed border-brand-green/60 rounded-3xl p-6 sm:p-8 space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-greenLight">Личный помощник</span>
+          <h3 class="text-xl sm:text-2xl font-black text-white mt-0.5">Быстрый генератор карточки авто</h3>
+        </div>
+        <button type="button" onclick="document.getElementById('adminHelper').style.display='none'" class="text-xs text-zinc-400 hover:text-white bg-brand-black px-3 py-1.5 rounded-lg border border-brand-border">
+          Скрыть блок
+        </button>
+      </div>
+
+      <!-- РЯД 1: МАРКА, МОДЕЛЬ, ГОД, ЦЕНА -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">1. Марка авто</label>
+          <select id="hBrandSelect" onchange="onBrandChange()" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white"></select>
+          <input id="hCustomBrand" type="text" placeholder="Впиши марку (напр. Subaru)" class="hidden mt-2 w-full bg-brand-black border border-brand-green rounded-xl px-3.5 py-2 text-white" />
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">2. Модель авто</label>
+          <select id="hModelSelect" onchange="onModelChange()" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white"></select>
+          <input id="hCustomModel" type="text" placeholder="Впиши модель (напр. Forester)" class="hidden mt-2 w-full bg-brand-black border border-brand-green rounded-xl px-3.5 py-2 text-white" />
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">3. Год выпуска</label>
+          <select id="hYear" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white">
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+            <option value="2022" selected>2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+            <option value="2019">2019</option>
+            <option value="2018">2018</option>
+            <option value="2017">2017</option>
+            <option value="2016">2016</option>
+            <option value="2015">2015</option>
+            <option value="2014">2014</option>
+            <option value="2013">2013</option>
+            <option value="2012">2012</option>
+            <option value="2011">2011</option>
+            <option value="2010">2010</option>
+            <option value="2009">2009</option>
+            <option value="2008">2008</option>
+            <option value="2007">2007</option>
+            <option value="2006">2006</option>
+            <option value="2005">2005</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">4. Цена в ₸ (только цифры)</label>
+          <input id="hPrice" type="number" step="50000" placeholder="Например: 8500000" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white" />
+        </div>
+      </div>
+
+      <!-- РЯД 2: ЛИТРАЖ, ТОПЛИВО, КПП, ПРИВОД -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">5. Объём двигателя (литраж)</label>
+          <select id="hLiters" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white">
+            <option value="1.0 л">1.0 л</option>
+            <option value="1.2 л">1.2 л</option>
+            <option value="1.3 л">1.3 л</option>
+            <option value="1.4 л">1.4 л</option>
+            <option value="1.5 л">1.5 л</option>
+            <option value="1.6 л">1.6 л</option>
+            <option value="1.8 л">1.8 л</option>
+            <option value="2.0 л" selected>2.0 л</option>
+            <option value="2.2 л">2.2 л</option>
+            <option value="2.4 л">2.4 л</option>
+            <option value="2.5 л">2.5 л</option>
+            <option value="2.7 л">2.7 л</option>
+            <option value="3.0 л">3.0 л</option>
+            <option value="3.5 л">3.5 л</option>
+            <option value="4.0 л">4.0 л</option>
+            <option value="4.4 л">4.4 л</option>
+            <option value="4.6 л">4.6 л</option>
+            <option value="5.0 л">5.0 л</option>
+            <option value="5.5 л">5.5 л</option>
+            <option value="none">Без объёма (Электро)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">6. Вид топлива</label>
+          <select id="hFuel" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white">
+            <option value="Бензин" selected>Бензин</option>
+            <option value="Дизель">Дизель</option>
+            <option value="Газ">Газ</option>
+            <option value="Газ-Бензин">Газ-Бензин</option>
+            <option value="Гибрид">Гибрид</option>
+            <option value="Электро">Электро</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">7. Коробка передач</label>
+          <select id="hTrans" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white">
+            <option value="АКПП" selected>АКПП (Автомат)</option>
+            <option value="МКПП">МКПП (Механика)</option>
+            <option value="Вариатор">Вариатор (CVT)</option>
+            <option value="Робот">Робот (DSG / DCT)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">8. Привод</label>
+          <select id="hDrive" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white">
+            <option value="Передний" selected>Передний</option>
+            <option value="Полный">Полный (4WD / AWD)</option>
+            <option value="Задний">Задний</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- РЯД 3: ПРОБЕГ, ПЛОЩАДКА, ФОТО, КОЛИЧЕСТВО -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">9. Пробег (в км, только цифры)</label>
+          <input id="hMileage" type="number" step="1000" placeholder="Например: 54000" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white" />
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">10. Площадка (филиал)</label>
+          <select id="hBranch" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white">
+            <option value="kamzina">Камзина, 78 (+7 706 635-01-01)</option>
+            <option value="tolstogo">Толстого, 107/1 (+7 706 635-01-10)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">11. Имя файла фото (без номера)</label>
+          <input id="hImgPrefix" type="text" placeholder="Напр: camry (будет camry1.jpg)" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white" />
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">12. Сколько фото у авто?</label>
+          <select id="hImgCount" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white">
+            <option value="1">1 фото</option>
+            <option value="2">2 фото</option>
+            <option value="3">3 фото</option>
+            <option value="4">4 фото</option>
+            <option value="5">5 фото</option>
+            <option value="6">6 фото</option>
+            <option value="7">7 фото</option>
+            <option value="8">8 фото</option>
+            <option value="9" selected>9 фото</option>
+            <option value="10">10 фото</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- РЯД 4: ПЛАШКА И ОПИСАНИЕ -->
+      <div class="grid sm:grid-cols-2 gap-3 text-sm">
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">13. Плашка на фото</label>
+          <select id="hBadge" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white">
+            <option value="В наличии" selected>В наличии</option>
+            <option value="Топ выбор">Топ выбор</option>
+            <option value="В рассрочку">В рассрочку</option>
+            <option value="Свежий привоз">Свежий привоз</option>
+            <option value="Без вложений">Без вложений</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-[11px] text-zinc-400 mb-1">14. Описание</label>
+          <select id="hDescTemplate" onchange="toggleCustomDesc()" class="w-full bg-brand-black border border-brand-border rounded-xl px-3.5 py-2.5 text-white">
+            <option value="default" selected>Стандартное (кредит, рассрочка, Trade-In)</option>
+            <option value="clean">Отличное техническое состояние, ухоженный салон</option>
+            <option value="custom">Написать своё описание...</option>
+          </select>
+          <input id="hCustomDesc" type="text" placeholder="Своё описание авто" class="hidden mt-2 w-full bg-brand-black border border-brand-green rounded-xl px-3.5 py-2 text-white" />
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <button type="button" onclick="buildCarSnippet()" class="bg-brand-green hover:bg-brand-greenLight text-white font-bold text-sm px-5 py-2.5 rounded-xl transition">
+          Сформировать код машины
+        </button>
+        <button type="button" onclick="copyCarSnippet()" class="bg-zinc-800 hover:bg-zinc-700 text-white font-bold text-sm px-5 py-2.5 rounded-xl transition">
+          Скопировать готовый блок
+        </button>
+        <span id="copyStatus" class="text-xs text-brand-greenLight font-semibold hidden">Скопировано! Вставляй в const cars</span>
+      </div>
+
+      <textarea id="hOutput" rows="9" readonly placeholder="Выбери марку, модель, объём, топливо и нажми «Сформировать код машины»" class="w-full bg-brand-black border border-brand-border rounded-xl p-3.5 text-xs font-mono text-brand-greenLight"></textarea>
+    </div>
+  </section>
+
+  <script>
+    // БАЗА АВТОМОБИЛЕЙ
+    const cars = [
+      {
+        id: 8,
+        title: "Nissan Qashqai",
+        year: 2017,
+        price: 7000000,
+        engine: "1.2 л • Бензин",
+        transmission: "Вариатор",
+        drive: "Передний",
+        mileage: "246 000 км",
+        branch: "tolstogo",
+        branchLabel: "ул. Толстого, 107/1",
+        waPhone: "77066350110",
+        badge: "В наличии",
+        images: [
+          "images/qashqai1.jpg",
+          "images/qashqai2.jpg",
+          "images/qashqai3.jpg",
+          "images/qashqai4.jpg",
+          "images/qashqai5.jpg",
+          "images/qashqai6.jpg",
+          "images/qashqai7.jpg",
+          "images/qashqai8.jpg",
+          "images/qashqai9.jpg"
+        ],
+        desc: "Автомобиль на площадке ул. Толстого, 107/1. Доступен в автокредит, рассрочку и Trade-In."
+      },
+      {
+        id: 9,
+        title: "Hyundai Grandeur",
+        year: 2015,
+        price: 7800000,
+        engine: "3.0 л • Газ",
+        transmission: "АКПП",
+        drive: "Передний",
+        mileage: "203 000 км",
+        branch: "tolstogo",
+        branchLabel: "ул. Толстого, 107/1",
+        waPhone: "77066350110",
+        badge: "В наличии",
+        images: [
+          "images/grandeur1.jpg",
+          "images/grandeur2.jpg",
+          "images/grandeur3.jpg",
+          "images/grandeur4.jpg",
+          "images/grandeur5.jpg",
+          "images/grandeur6.jpg",
+          "images/grandeur7.jpg",
+          "images/grandeur8.jpg",
+          "images/grandeur9.jpg"
+        ],
+        desc: "Автомобиль на площадке ул. Толстого, 107/1. Доступен в автокредит, рассрочку и Trade-In."
+      } ,
+            {
+        id: 10,
+        title: "Kia Stinger",
+        year: 2021,
+        price: 13900000,
+        engine: "2.5 л • Бензин",
+        transmission: "АКПП",
+        drive: "Полный",
+        mileage: "50 000 км",
+        branch: "tolstogo",
+        branchLabel: "ул. Толстого, 107/1",
+        waPhone: "77066350110",
+        badge: "В наличии",
+        images: [
+          "images/stinger1.jpg",
+          "images/stinger2.jpg",
+          "images/stinger3.jpg",
+          "images/stinger4.jpg",
+          "images/stinger5.jpg",
+          "images/stinger6.jpg",
+          "images/stinger7.jpg",
+          "images/stinger8.jpg",
+          "images/stinger9.jpg"
+        ],
+        desc: "Автомобиль на площадке ул. Толстого, 107/1. Доступен в автокредит, рассрочку и Trade-In."
+      },
+            {
+        id: 11,
+        title: "Hyundai Elantra",
+        year: 2023,
+        price: 7900000,
+        engine: "1.6 л • Бензин",
+        transmission: "АКПП",
+        drive: "Передний",
+        mileage: "57 000 км",
+        branch: "tolstogo",
+        branchLabel: "ул. Толстого, 107/1",
+        waPhone: "77066350101",
+        badge: "В наличии",
+        images: [
+          "images/elantra1.jpg",
+          "images/elantra2.jpg",
+          "images/elantra3.jpg",
+          "images/elantra4.jpg",
+          "images/elantra5.jpg",
+          "images/elantra6.jpg",
+          "images/elantra7.jpg",
+          "images/elantra8.jpg",
+          "images/elantra9.jpg"
+        ],
+        desc: "Автомобиль на площадке ул. Толстого 107/1. Доступен в автокредит, рассрочку и Trade-In."
+      },
+    ];
+
+    const formatKZT = (num) => num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " ₸";
+
+    function getApproxMonthly(price) {
+      const loan = price * 0.8;
+      const r = 0.195 / 12;
+      const n = 84;
+      return Math.round(loan * (r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1));
+    } 
+      
+
+    const navTabs = document.querySelectorAll(".nav-tab");
+    function setActiveTab(targetId) {
+      navTabs.forEach(tab => {
+        const isMatch = tab.dataset.nav === targetId;
+        tab.classList.toggle("bg-brand-green", isMatch);
+        tab.classList.toggle("text-white", isMatch);
+        tab.classList.toggle("text-zinc-300", !isMatch);
+      });
+    }
+
+    navTabs.forEach(tab => {
+      tab.addEventListener("click", () => setActiveTab(tab.dataset.nav));
+    });
+
+    window.addEventListener("scroll", () => {
+      const sections = ["catalog", "calculator", "services", "contacts"];
+      let current = "";
+      for (const id of sections) {
+        const el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top <= 170) current = id;
+      }
+      if (current) setActiveTab(current);
+    });
+
+    let activeBranch = "all";
+    let activeBudget = "all";
+    let activeSort = "default";
+    let searchQuery = "";
+
+    const carsGrid = document.getElementById("carsGrid");
+    const emptyState = document.getElementById("emptyState");
+    const carsCounter = document.getElementById("carsCounter");
+
+    function renderCars() {
+      let filtered = cars.filter(c => {
+        const matchBranch = activeBranch === "all" || c.branch === activeBranch;
+        const matchBudget = activeBudget === "all" || c.price <= Number(activeBudget);
+        const matchSearch = c.title.toLowerCase().includes(searchQuery.toLowerCase());
+        return matchBranch && matchBudget && matchSearch;
+      });
+
+      if (activeSort === "priceAsc") filtered.sort((a, b) => a.price - b.price);
+      if (activeSort === "priceDesc") filtered.sort((a, b) => b.price - a.price);
+      if (activeSort === "yearDesc") filtered.sort((a, b) => b.year - a.year);
+
+      carsCounter.textContent = `${filtered.length} авто`;
+
+      if (filtered.length === 0) {
+        carsGrid.innerHTML = "";
+        emptyState.classList.remove("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+
+      carsGrid.innerHTML = filtered.map(car => {
+        const waText = encodeURIComponent(`Здравствуйте! Интересует ${car.title} (${car.year} г., ${formatKZT(car.price)}) — ${car.branchLabel}.`);
+        const approxMonthly = getApproxMonthly(car.price);
+
+        return `
+          <div class="bg-brand-card border border-brand-border hover:border-brand-green/60 rounded-3xl overflow-hidden flex flex-col justify-between transition group shadow-lg">
+            <div>
+              <div class="relative h-56 overflow-hidden bg-zinc-900 cursor-pointer" onclick="openCarModal(${car.id})">
+                <img src="${car.images[0]}" alt="${car.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/30"></div>
+
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-black/75 backdrop-blur-md text-[11px] font-semibold text-zinc-200 border border-white/10">
+                  ${car.branchLabel}
+                </span>
+
+                ${car.badge ? `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-brand-green text-white text-[11px] font-bold">${car.badge}</span>` : ""}
+
+                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs text-zinc-200">
+                  <span class="font-bold bg-black/60 backdrop-blur-sm px-2.5 py-1 rounded-lg">${car.year} год</span>
+                  <span class="bg-black/60 backdrop-blur-sm px-2.5 py-1 rounded-lg">${car.mileage}</span>
+                </div>
+              </div>
+
+              <div class="p-5">
+                <h3 class="text-lg font-extrabold text-white group-hover:text-brand-greenLight transition cursor-pointer" onclick="openCarModal(${car.id})">
+                  ${car.title}
+                </h3>
+
+                <div class="flex items-baseline justify-between gap-2 mt-1.5">
+                  <div class="text-2xl font-black text-brand-greenLight">${formatKZT(car.price)}</div>
+                  <div class="text-xs text-zinc-400">от <span class="text-zinc-200 font-bold">${formatKZT(approxMonthly)}</span>/мес</div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-2 mt-4 pt-4 border-t border-brand-border text-[11px] text-zinc-400">
+                  <div class="bg-brand-black/60 rounded-xl p-2 text-center">
+                    <span class="block text-zinc-500">Двигатель</span>
+                    <strong class="text-zinc-200 font-semibold">${car.engine.split("•")[0]}</strong>
+                  </div>
+                  <div class="bg-brand-black/60 rounded-xl p-2 text-center">
+                    <span class="block text-zinc-500">Коробка</span>
+                    <strong class="text-zinc-200 font-semibold">${car.transmission}</strong>
+                  </div>
+                  <div class="bg-brand-black/60 rounded-xl p-2 text-center">
+                    <span class="block text-zinc-500">Привод</span>
+                    <strong class="text-zinc-200 font-semibold">${car.drive.split(" ")[0]}</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-5 pb-5 space-y-2">
+              <div class="flex gap-2">
+                <a href="https://wa.me/${car.waPhone}?text=${waText}" target="_blank" rel="noopener"
+                   class="flex-1 text-center bg-brand-green hover:bg-brand-greenLight text-white text-xs sm:text-sm font-bold py-3 rounded-xl transition">
+                  Написать в WhatsApp
+                </a>
+                <button type="button" onclick="openCarModal(${car.id})"
+                        class="bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-xs sm:text-sm font-semibold px-3.5 py-3 rounded-xl transition">
+                  Фото и инфо
+                </button>
+              </div>
+              <button type="button" onclick="applyCarToCalc(${car.id})"
+                      class="w-full text-center bg-brand-black hover:bg-zinc-900 border border-brand-border text-zinc-300 hover:text-brand-greenLight text-xs font-semibold py-2 rounded-xl transition">
+                Рассчитать кредит на этот авто →
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function resetFilters() {
+      activeBranch = "all";
+      activeBudget = "all";
+      activeSort = "default";
+      searchQuery = "";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("budgetSelect").value = "all";
+      document.getElementById("sortSelect").value = "default";
+      document.querySelectorAll(".branch-btn").forEach(b => {
+        const isAll = b.dataset.branch === "all";
+        b.classList.toggle("bg-brand-green", isAll);
+        b.classList.toggle("text-white", isAll);
+        b.classList.toggle("text-zinc-400", !isAll);
+      });
+      renderCars();
+    }
+
+    document.querySelectorAll(".branch-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".branch-btn").forEach(b => {
+          b.classList.remove("bg-brand-green", "text-white");
+          b.classList.add("text-zinc-400");
+        });
+        btn.classList.add("bg-brand-green", "text-white");
+        btn.classList.remove("text-zinc-400");
+        activeBranch = btn.dataset.branch;
+        renderCars();
+      });
+    });
+
+    document.getElementById("budgetSelect").addEventListener("change", (e) => {
+      activeBudget = e.target.value;
+      renderCars();
+    });
+
+    document.getElementById("sortSelect").addEventListener("change", (e) => {
+      activeSort = e.target.value;
+      renderCars();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderCars();
+    });
+
+    const carModal = document.getElementById("carModal");
+    let modalCurrentCarId = null;
+
+    function setModalPhoto(src) {
+      document.getElementById("modalImg").src = src;
+      document.getElementById("modalBgImg").src = src;
+    }
+
+    function openCarModal(id) {
+      const car = cars.find(c => c.id === id);
+      if (!car) return;
+      modalCurrentCarId = id;
+
+      setModalPhoto(car.images[0]);
+      document.getElementById("modalBranchBadge").textContent = car.branchLabel;
+      document.getElementById("modalTitle").textContent = `${car.title}, ${car.year} г.`;
+      document.getElementById("modalPrice").textContent = formatKZT(car.price);
+      document.getElementById("modalMonthlyBadge").textContent = `Ориентировочный платеж в кредит от ${formatKZT(getApproxMonthly(car.price))}/мес.`;
+      document.getElementById("modalDesc").textContent = car.desc;
+
+      const thumbs = document.getElementById("modalThumbs");
+      if (car.images.length > 1) {
+        thumbs.innerHTML = car.images.map((src, idx) => `
+          <img src="${src}" onclick="setModalPhoto('${src}')"
+               class="w-20 h-14 object-cover rounded-xl cursor-pointer border-2 ${idx === 0 ? 'border-brand-green' : 'border-transparent'} hover:border-brand-greenLight transition" />
+        `).join("");
+      } else {
+        thumbs.innerHTML = "";
+      }
+
+      document.getElementById("modalSpecs").innerHTML = `
+        <div><span class="text-zinc-500 block">Двигатель</span><strong class="text-white">${car.engine}</strong></div>
+        <div><span class="text-zinc-500 block">КПП</span><strong class="text-white">${car.transmission}</strong></div>
+        <div><span class="text-zinc-500 block">Привод</span><strong class="text-white">${car.drive}</strong></div>
+        <div><span class="text-zinc-500 block">Пробег</span><strong class="text-white">${car.mileage}</strong></div>
+      `;
+
+      const waText = encodeURIComponent(`Здравствуйте! Интересует ${car.title} (${car.year} г., ${formatKZT(car.price)}) — ${car.branchLabel}.`);
+      document.getElementById("modalWaLink").href = `https://wa.me/${car.waPhone}?text=${waText}`;
+
+      carModal.classList.remove("hidden");
+      carModal.classList.add("flex");
+    }
+
+    function closeCarModal() {
+      carModal.classList.add("hidden");
+      carModal.classList.remove("flex");
+    }
+
+    document.getElementById("closeModal").addEventListener("click", closeCarModal);
+    carModal.addEventListener("click", (e) => {
+      if (e.target === carModal) closeCarModal();
+    });
+
+    document.getElementById("modalCalcBtn").addEventListener("click", () => {
+      if (modalCurrentCarId) {
+        closeCarModal();
+        applyCarToCalc(modalCurrentCarId);
+      }
+    });
+
+    let selectedGoal = "Автокредит (~15 банков)";
+    let selectedLeadBranch = "kamzina";
+
+    document.querySelectorAll(".goal-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".goal-chip").forEach(b => {
+          b.classList.remove("bg-brand-green", "text-white", "border-brand-green");
+          b.classList.add("bg-brand-black", "text-zinc-300", "border-brand-border");
+        });
+        btn.classList.add("bg-brand-green", "text-white", "border-brand-green");
+        btn.classList.remove("bg-brand-black", "text-zinc-300", "border-brand-border");
+        selectedGoal = btn.dataset.goal;
+      });
+    });
+
+    document.querySelectorAll(".lead-branch-chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".lead-branch-chip").forEach(b => {
+          b.classList.remove("bg-brand-green/20", "text-brand-greenLight", "border-brand-green");
+          b.classList.add("bg-brand-black", "text-zinc-300", "border-brand-border");
+        });
+        btn.classList.add("bg-brand-green/20", "text-brand-greenLight", "border-brand-green");
+        btn.classList.remove("bg-brand-black", "text-zinc-300", "border-brand-border");
+        selectedLeadBranch = btn.dataset.branch;
+      });
+    });
+
+    document.getElementById("quickLeadForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const note = document.getElementById("leadNote").value.trim();
+      const phone = selectedLeadBranch === "kamzina" ? "77066350101" : "77066350110";
+      const branchName = selectedLeadBranch === "kamzina" ? "ул. Камзина, 78" : "ул. Толстого, 107/1";
+      let msg = `Здравствуйте! Заявка с сайта Kereku Auto.\nУслуга: ${selectedGoal}\nФилиал: ${branchName}`;
+      if (note) msg += `\nЗапрос: ${note}`;
+      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`, "_blank");
+    });
+
+    let isInstallment = false;
+    let calcCarTitle = "";
+
+    const calcPrice = document.getElementById("calcPrice");
+    const calcDown = document.getElementById("calcDown");
+    const calcMonths = document.getElementById("calcMonths");
+    const modeCreditBtn = document.getElementById("modeCredit");
+    const modeInstallmentBtn = document.getElementById("modeInstallment");
+
+    function applyCarToCalc(id) {
+      const car = cars.find(c => c.id === id);
+      if (!car) return;
+      calcCarTitle = `${car.title} (${car.year} г.)`;
+      calcPrice.value = Math.min(35000000, Math.max(2000000, car.price));
+      document.getElementById("calcCarName").textContent = calcCarTitle;
+      const badge = document.getElementById("calcSelectedCarBadge");
+      badge.classList.remove("hidden");
+      badge.classList.add("inline-flex");
+      updateCalculator();
+      document.getElementById("calculator").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function clearCalcCar() {
+      calcCarTitle = "";
+      const badge = document.getElementById("calcSelectedCarBadge");
+      badge.classList.add("hidden");
+      badge.classList.remove("inline-flex");
+    }
+
+    function setDownPct(pct) {
+      calcDown.value = pct;
+      updateCalculator();
+    }
+
+    function setMonths(m) {
+      if (isInstallment && m > 36) m = 36;
+      calcMonths.value = m;
+      updateCalculator();
+    }
+
+    modeCreditBtn.addEventListener("click", () => {
+      isInstallment = false;
+      modeCreditBtn.classList.add("bg-brand-green", "text-white");
+      modeCreditBtn.classList.remove("text-zinc-400");
+      modeInstallmentBtn.classList.remove("bg-brand-green", "text-white");
+      modeInstallmentBtn.classList.add("text-zinc-400");
+      calcMonths.max = 84;
+      updateCalculator();
+    });
+
+    modeInstallmentBtn.addEventListener("click", () => {
+      isInstallment = true;
+      modeInstallmentBtn.classList.add("bg-brand-green", "text-white");
+      modeInstallmentBtn.classList.remove("text-zinc-400");
+      modeCreditBtn.classList.remove("bg-brand-green", "text-white");
+      modeCreditBtn.classList.add("text-zinc-400");
+      if (Number(calcMonths.value) > 24) calcMonths.value = 24;
+      calcMonths.max = 36;
+      if (Number(calcDown.value) < 20) calcDown.value = 20;
+      updateCalculator();
+    });
+
+    function updateCalculator() {
+      const price = Number(calcPrice.value);
+      const downPct = Number(calcDown.value);
+      const months = Number(calcMonths.value);
+      const downAmount = Math.round(price * (downPct / 100));
+      const loanAmount = price - downAmount;
+      let monthly = 0;
+
+      if (loanAmount > 0) {
+        if (isInstallment) {
+          monthly = Math.round(loanAmount / months);
+        } else {
+          const r = 0.195 / 12;
+          monthly = Math.round(loanAmount * (r * Math.pow(1 + r, months)) / (Math.pow(1 + r, months) - 1));
+        }
+      }
+
+      document.getElementById("calcPriceVal").textContent = formatKZT(price);
+      document.getElementById("calcDownPct").textContent = downPct;
+      document.getElementById("calcDownVal").textContent = formatKZT(downAmount);
+      document.getElementById("calcMonthsVal").textContent = `${months} мес.`;
+      document.getElementById("calcLoanAmount").textContent = formatKZT(loanAmount);
+      document.getElementById("calcMonthly").textContent = formatKZT(monthly);
+    }
+
+    [calcPrice, calcDown, calcMonths].forEach(el => el.addEventListener("input", updateCalculator));
+
+    document.getElementById("sendCalcWa").addEventListener("click", () => {
+      const type = isInstallment ? "Рассрочка" : "Автокредит (~15 банков)";
+      const price = document.getElementById("calcPriceVal").textContent;
+      const down = document.getElementById("calcDownVal").textContent;
+      const months = document.getElementById("calcMonthsVal").textContent;
+      const monthly = document.getElementById("calcMonthly").textContent;
+      let msg = `Здравствуйте! Расчет с сайта Kereku Auto:\n`;
+      if (calcCarTitle) msg += `Авто: ${calcCarTitle}\n`;
+      msg += `Программа: ${type}\nСтоимость: ${price}\nВзнос: ${down}\nСрок: ${months}\nПлатеж: ~${monthly}/мес.`;
+      window.open(`https://wa.me/77066350101?text=${encodeURIComponent(msg)}`, "_blank");
+    });
+
+    const servicesData = {
+      credit: {
+        title: "Автокредитование через ~15 банков-партнеров",
+        subtitle: "Не нужно ездить по банкам — подаем заявку сразу в несколько банков из нашего салона и выбираем лучшее одобрение.",
+        steps: [
+          { num: "01", head: "Выбор автомобиля", text: "Выбираете авто на Камзина, 78 или Толстого, 107/1." },
+          { num: "02", head: "Заявка по 2 документам", text: "Менеджер отправляет анкету сразу в ~15 банков РК." },
+          { num: "03", head: "Выдача в день обращения", text: "Подписываете договор и уезжаете на своем автомобиле." }
+        ],
+        waPhone: "77066350101",
+        waMsg: "Здравствуйте! Хочу узнать условия автокредитования через банки-партнеры Kereku Auto.",
+        btnText: "Узнать шансы на одобрение в WhatsApp"
+      },
+      installment: {
+        title: "Выгодная рассрочка на автомобили",
+        subtitle: "Удобный вариант покупки автомобиля с первоначальным взносом без лишних переплат.",
+        steps: [
+          { num: "01", head: "Первоначальный взнос", text: "Вносите первоначальный взнос (наличными или своим авто по Trade-In)." },
+          { num: "02", head: "Быстрое оформление", text: "Оформляем график платежей прямо в автосалоне." },
+          { num: "03", head: "Авто сразу ваше", text: "Забираете автомобиль сразу после оформления." }
+        ],
+        waPhone: "77066350101",
+        waMsg: "Здравствуйте! Интересуют условия рассрочки на авто в Kereku Auto.",
+        btnText: "Запросить условия рассрочки"
+      },
+      tradein: {
+        title: "Trade-In — обмен вашего авто на любое с площадки",
+        subtitle: "Ваш текущий автомобиль может стать первоначальным взносом по кредиту или частью оплаты за более свежую машину.",
+        steps: [
+          { num: "01", head: "Быстрая оценка", text: "Оцениваем ваше авто на площадке или предварительно по фото в WhatsApp." },
+          { num: "02", head: "Выбор нового авто", text: "Выбираете любой автомобиль из наличия на двух точках." },
+          { num: "03", head: "Обмен за 1 визит", text: "Разницу можно доплатить наличными или оформить в автокредит." }
+        ],
+        waPhone: "77066350110",
+        waMsg: "Здравствуйте! Хочу оценить свой автомобиль для обмена по программе Trade-In.",
+        btnText: "Оценить мое авто по Trade-In"
+      },
+      commission: {
+        title: "Комиссионная продажа вашего автомобиля",
+        subtitle: "Продадим ваш автомобиль быстрее, потому что у нас покупатели могут забрать его в автокредит через ~15 банков.",
+        steps: [
+          { num: "01", head: "Прием на площадку", text: "Ставим авто на видное место на Камзина, 78 или Толстого, 107/1." },
+          { num: "02", head: "Продвижение и показы", text: "Делаем фото/видео для Instagram @kereku_auto и показываем клиентам." },
+          { num: "03", head: "Продажа в кредит", text: "Оформляем сделку с покупателем через банк, вы получаете деньги." }
+        ],
+        waPhone: "77066350110",
+        waMsg: "Здравствуйте! Хочу поставить свой автомобиль на комиссионную продажу в Kereku Auto.",
+        btnText: "Поставить авто на комиссию"
+      }
+    };
+
+    const serviceContent = document.getElementById("serviceContent");
+    function renderService(key) {
+      const s = servicesData[key];
+      serviceContent.innerHTML = `
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 space-y-4">
+            <h3 class="text-2xl sm:text-3xl font-black leading-tight">${s.title}</h3>
+            <p class="text-sm sm:text-base text-zinc-400 leading-relaxed">${s.subtitle}</p>
+            <div class="pt-2">
+              <a href="https://wa.me/${s.waPhone}?text=${encodeURIComponent(s.waMsg)}" target="_blank" rel="noopener"
+                 class="inline-flex items-center gap-2 bg-brand-green hover:bg-brand-greenLight text-white font-bold px-6 py-3.5 rounded-xl transition shadow-lg shadow-brand-green/20">
+                <span>${s.btnText}</span>
+                <span>→</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-7 grid sm:grid-cols-3 gap-4">
+            ${s.steps.map(st => `
+              <div class="bg-brand-black border border-brand-border rounded-2xl p-5">
+                <div class="text-brand-greenLight font-black text-xl mb-2">${st.num}</div>
+                <div class="font-bold text-white text-sm mb-1.5">${st.head}</div>
+                <p class="text-xs text-zinc-400 leading-relaxed">${st.text}</p>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    document.querySelectorAll(".service-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".service-tab").forEach(t => {
+          t.classList.remove("bg-brand-green", "text-white");
+          t.classList.add("bg-brand-card", "border", "border-brand-border", "text-zinc-300");
+        });
+        tab.classList.add("bg-brand-green", "text-white");
+        tab.classList.remove("bg-brand-card", "border", "border-brand-border", "text-zinc-300");
+        renderService(tab.dataset.service);
+      });
+    });
+
+    const contactModal = document.getElementById("contactModal");
+    function openContactModal() {
+      contactModal.classList.remove("hidden");
+      contactModal.classList.add("flex");
+    }
+    function closeContactModal() {
+      contactModal.classList.add("hidden");
+      contactModal.classList.remove("flex");
+    }
+    contactModal.addEventListener("click", (e) => {
+      if (e.target === contactModal) closeContactModal();
+    });
+
+    // БАЗА МАРОК И МОДЕЛЕЙ ДЛЯ ПОМОЩНИКА
+    const brandModelsMap = {
+      "Toyota": ["Camry 75", "Camry 70", "Camry 55", "Camry 50", "Camry 40", "Corolla", "RAV4", "Land Cruiser Prado", "Land Cruiser 200", "Land Cruiser 300", "Highlander", "CH-R", "Avalon"],
+      "Hyundai": ["Elantra", "Accent", "Sonata", "Tucson", "Santa Fe", "Creta", "Palisade", "Bayon", "i30", "Grandeur"],
+      "Kia": ["K5", "Rio", "Cerato", "Sportage", "Sorento", "Seltos", "Optima", "Soul", "Carnival"],
+      "Lada": ["Granta", "Vesta", "Priora", "Largus", "Niva Legend", "Niva Travel", "2114", "Kalina"],
+      "Chevrolet": ["Cobalt", "Nexia", "Monza", "Onix", "Tracker", "Captiva", "Cruze", "Malibu", "Lacetti"],
+      "Volkswagen": ["Polo", "Passat", "Tiguan", "Jetta", "Golf", "Touareg", "Bora"],
+      "Changan": ["UNI-V", "UNI-K", "UNI-T", "CS55 Plus", "CS35 Plus", "CS75 Plus", "Alsvin"],
+      "Geely": ["Coolray", "Monjaro", "Tugella", "Emgrand", "Atlas Pro", "Okavango"],
+      "Haval": ["Jolion", "M6", "F7", "F7x", "Dargo", "H6"],
+      "Chery": ["Tiggo 7 Pro", "Tiggo 8 Pro", "Tiggo 4 Pro", "Arrizo 8"],
+      "BYD": ["Song Plus", "Han", "Chazor", "Seagull", "Yuan Plus", "Tang"],
+      "Lexus": ["ES 250", "ES 350", "RX 350", "RX 300", "NX 200", "GX 460", "LX 570"],
+      "Mercedes-Benz": ["E-Class", "C-Class", "S-Class", "GLE", "GLC", "CLA"],
+      "BMW": ["5 Series", "3 Series", "X5", "X6", "X3", "7 Series"],
+      "Nissan": ["Qashqai", "X-Trail", "Almera", "Juke", "Teana", "Patrol"],
+      "Mitsubishi": ["Outlander", "ASX", "Pajero", "Lancer", "Eclipse Cross"],
+      "Skoda": ["Octavia", "Rapid", "Kodiaq", "Karoq", "Superb"],
+      "Renault": ["Duster", "Logan", "Sandero", "Kaptur", "Arkana"],
+      "Audi": ["A6", "A4", "Q5", "Q7", "A5"],
+      "Mazda": ["6", "3", "CX-5", "CX-9"],
+      "Honda": ["Accord", "Civic", "CR-V"]
+    };
+
+    function initBrandSelect() {
+      const brandSel = document.getElementById("hBrandSelect");
+      const brands = Object.keys(brandModelsMap);
+      brandSel.innerHTML = brands.map(b => `<option value="${b}">${b}</option>`).join("") +
+        `<option value="custom">Своя марка (вписать)...</option>`;
+      onBrandChange();
+    }
+
+    function onBrandChange() {
+      const brandSel = document.getElementById("hBrandSelect").value;
+      const customBrandInput = document.getElementById("hCustomBrand");
+      const modelSel = document.getElementById("hModelSelect");
+      const customModelInput = document.getElementById("hCustomModel");
+
+      if (brandSel === "custom") {
+        customBrandInput.classList.remove("hidden");
+        customBrandInput.focus();
+        modelSel.innerHTML = `<option value="custom">Своя модель (вписать)...</option>`;
+        customModelInput.classList.remove("hidden");
+      } else {
+        customBrandInput.classList.add("hidden");
+        const models = brandModelsMap[brandSel] || [];
+        modelSel.innerHTML = models.map(m => `<option value="${m}">${m}</option>`).join("") +
+          `<option value="custom">Своя модель (вписать)...</option>`;
+        customModelInput.classList.add("hidden");
+      }
+    }
+
+    function onModelChange() {
+      const modelSel = document.getElementById("hModelSelect").value;
+      const customModelInput = document.getElementById("hCustomModel");
+      customModelInput.classList.toggle("hidden", modelSel !== "custom");
+      if (modelSel === "custom") customModelInput.focus();
+    }
+
+    function toggleCustomDesc() {
+      const sel = document.getElementById("hDescTemplate").value;
+      const customInput = document.getElementById("hCustomDesc");
+      customInput.classList.toggle("hidden", sel !== "custom");
+      if (sel === "custom") customInput.focus();
+    }
+
+    function buildCarSnippet() {
+      const brandSel = document.getElementById("hBrandSelect").value;
+      const brand = brandSel === "custom"
+        ? (document.getElementById("hCustomBrand").value.trim() || "Марка")
+        : brandSel;
+
+      const modelSel = document.getElementById("hModelSelect").value;
+      const model = modelSel === "custom"
+        ? (document.getElementById("hCustomModel").value.trim() || "Модель")
+        : modelSel;
+
+      const title = `${brand} ${model}`.trim();
+
+      const year = Number(document.getElementById("hYear").value) || 2022;
+      const price = Number(document.getElementById("hPrice").value) || 8500000;
+      const branch = document.getElementById("hBranch").value;
+
+      const liters = document.getElementById("hLiters").value;
+      const fuel = document.getElementById("hFuel").value;
+      const engine = (liters === "none" || fuel === "Электро") ? fuel : `${liters} • ${fuel}`;
+
+      const transmission = document.getElementById("hTrans").value;
+      const drive = document.getElementById("hDrive").value;
+
+      const rawMileage = document.getElementById("hMileage").value.trim();
+      const mileage = rawMileage
+        ? rawMileage.replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " км"
+        : "50 000 км";
+
+      const badge = document.getElementById("hBadge").value;
+
+      const isKam = branch === "kamzina";
+      const branchLabel = isKam ? "ул. Камзина, 78" : "ул. Толстого, 107/1";
+      const waPhone = isKam ? "77066350101" : "77066350110";
+
+      const prefix = (document.getElementById("hImgPrefix").value.trim() || "car")
+        .replace(/^images\//i, "")
+        .replace(/\.(jpg|jpeg|png|webp)$/i, "");
+      const imgCount = Number(document.getElementById("hImgCount").value) || 1;
+      const imagesList = [];
+      for (let i = 1; i <= imgCount; i++) {
+        imagesList.push(`          "images/${prefix}${i}.jpg"`);
+      }
+
+      const descTpl = document.getElementById("hDescTemplate").value;
+      let desc = `Автомобиль на площадке ${branchLabel}. Доступен в автокредит, рассрочку и Trade-In.`;
+      if (descTpl === "clean") {
+        desc = `Отличное техническое состояние, ухоженный салон. Находится на площадке ${branchLabel}. Доступен в кредит и Trade-In.`;
+      } else if (descTpl === "custom") {
+        desc = document.getElementById("hCustomDesc").value.trim() || desc;
+      }
+
+      const maxId = cars.reduce((m, c) => Math.max(m, c.id), 9);
+      const nextId = maxId + 1;
+
+      const snippet = `      {
+        id: ${nextId},
+        title: "${title}",
+        year: ${year},
+        price: ${price},
+        engine: "${engine}",
+        transmission: "${transmission}",
+        drive: "${drive}",
+        mileage: "${mileage}",
+        branch: "${branch}",
+        branchLabel: "${branchLabel}",
+        waPhone: "${waPhone}",
+        badge: "${badge}",
+        images: [
+${imagesList.join(",\n")}
+        ],
+        desc: "${desc}"
+      },`;
+
+      document.getElementById("hOutput").value = snippet;
+    }
+
+    function copyCarSnippet() {
+      const out = document.getElementById("hOutput");
+      if (!out.value) buildCarSnippet();
+      out.select();
+      navigator.clipboard.writeText(out.value);
+      const status = document.getElementById("copyStatus");
+      status.classList.remove("hidden");
+      setTimeout(() => status.classList.add("hidden"), 2500);
+    }
+
+    initBrandSelect();
+    renderCars();
+    updateCalculator();
+    renderService("credit");
+    setActiveTab("catalog");
+  </script>
+</body>
+</html>
